@@ -4,6 +4,9 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 ### 🚀 Full-Stack Developer | AI Enthusiast | BTech CSE Student
 --------------------
 
+### 🚀 CHECK OUT MY PORTFOLIO -> <a href="https://harshitmavi.vercel.app">PORTFOLIO</a>
+--------------------
+
 
 I'm a Computer Science and Engineering student passionate about **full-stack development, artificial intelligence, and building practical software solutions**.
 
