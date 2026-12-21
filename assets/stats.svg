@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220"><rect width="1000" height="220" rx="16" fill="#0d1117" stroke="#30363d"/>
+<circle cx="125" cy="100" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="125" cy="100" r="52" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 125 100)"><animate attributeName="stroke-dashoffset" values="326.7;26.1;26.1;326.7" keyTimes="0;.25;.85;1" dur="8s" repeatCount="indefinite"/></circle>
+<text x="125" y="110" text-anchor="middle" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#38bdf8">39<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.85;1" dur="8s" repeatCount="indefinite"/></text>
+<text x="125" y="188" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#c9d1d9">Repositories</text>
+<circle cx="375" cy="100" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="375" cy="100" r="52" fill="none" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 375 100)"><animate attributeName="stroke-dashoffset" values="326.7;98.0;98.0;326.7" keyTimes="0;.25;.85;1" dur="8s" repeatCount="indefinite"/></circle>
+<text x="375" y="110" text-anchor="middle" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#a78bfa">7<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.85;1" dur="8s" repeatCount="indefinite"/></text>
+<text x="375" y="188" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#c9d1d9">Projects</text>
+<circle cx="625" cy="100" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="625" cy="100" r="52" fill="none" stroke="#fb923c" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 625 100)"><animate attributeName="stroke-dashoffset" values="326.7;49.0;49.0;326.7" keyTimes="0;.25;.85;1" dur="8s" repeatCount="indefinite"/></circle>
+<text x="625" y="110" text-anchor="middle" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#fb923c">9<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.85;1" dur="8s" repeatCount="indefinite"/></text>
+<text x="625" y="188" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#c9d1d9">Certifications</text>
+<circle cx="875" cy="100" r="52" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="875" cy="100" r="52" fill="none" stroke="#fbbf24" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 875 100)"><animate attributeName="stroke-dashoffset" values="326.7;0.0;0.0;326.7" keyTimes="0;.25;.85;1" dur="8s" repeatCount="indefinite"/></circle>
+<text x="875" y="110" text-anchor="middle" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">1<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.85;1" dur="8s" repeatCount="indefinite"/></text>
+<text x="875" y="188" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#c9d1d9">First Prize 🏆</text>
+</svg>
